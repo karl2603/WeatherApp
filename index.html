@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" href="Gemini_Generated_Image_biojuebiojuebioj.png">
+    <link rel='stylesheet'
+        href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="mainTextContainer">
+            <h3 class="mainText">Weather Forecast</h3>
+            <span class="subText">Get current weather information for any city</span>
+        </div>
+        <div class="inputContainer">
+            <input type="text" class="inputBox" placeholder="Enter city name">
+            <button class="searchBtn"><i class="fi fi-rr-search"></i></button>
+        </div>
+        <div class="cityDate">
+            <h3 class="city mainText"></h3>
+            <span class="date subText"></span>
+        </div>
+        <div class="twoContainer firstRow">
+            <div class="humidityContainer smallContainer">
+                <p class="smallContainerText"><i class="bi bi-droplet-fill"></i>Humidity</p>
+                <h4 class="humidity">65%</h4>
+            </div>
+            <div class="windContainer smallContainer">
+                <p class="smallContainerText"><i class="bi bi-wind"></i>Wind Speed</p>
+                <h4 class="Wind">12 km/h</h4>
+            </div>
+        </div>
+        <div class="twoContainer secondRow">
+            <div class="tempContainer smallContainer">
+                <p class="smallContainerText"><i class="bi bi-thermometer"></i>Temperature</p>
+                <h4 class="Temperature">32°C</h4>
+            </div>
+            <div class="visibilityContainer smallContainer">
+                <p class="smallContainerText"><i class="bi bi-eye-fill"></i>Visibility</p>
+                <h4 class="visibility">10 km</h4>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="index.js"></script>
+
+</html>
